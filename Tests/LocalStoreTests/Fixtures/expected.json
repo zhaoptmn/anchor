@@ -1,0 +1,462 @@
+{
+  "daily": [
+    {
+      "date": "2026-11-01",
+      "tasksDone": 4,
+      "focusMinutes": 145,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": 46
+    },
+    {
+      "date": "2026-11-02",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-03",
+      "tasksDone": 2,
+      "focusMinutes": 55,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": 32
+    },
+    {
+      "date": "2026-11-04",
+      "tasksDone": 1,
+      "focusMinutes": null,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1000,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-05",
+      "tasksDone": 5,
+      "focusMinutes": 170,
+      "setsDone": null,
+      "mealsTaken": 1,
+      "waterML": 2000,
+      "gameMinutes": 18
+    },
+    {
+      "date": "2026-11-06",
+      "tasksDone": 4,
+      "focusMinutes": 145,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": 56
+    },
+    {
+      "date": "2026-11-07",
+      "tasksDone": 3,
+      "focusMinutes": 105,
+      "setsDone": 9,
+      "mealsTaken": 2,
+      "waterML": 1500,
+      "gameMinutes": 49
+    },
+    {
+      "date": "2026-11-08",
+      "tasksDone": 2,
+      "focusMinutes": 55,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-09",
+      "tasksDone": 1,
+      "focusMinutes": 30,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1000,
+      "gameMinutes": 35
+    },
+    {
+      "date": "2026-11-10",
+      "tasksDone": 5,
+      "focusMinutes": 170,
+      "setsDone": 9,
+      "mealsTaken": 1,
+      "waterML": 2000,
+      "gameMinutes": 28
+    },
+    {
+      "date": "2026-11-11",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-12",
+      "tasksDone": 3,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1500,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-13",
+      "tasksDone": 2,
+      "focusMinutes": 55,
+      "setsDone": 9,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": 52
+    },
+    {
+      "date": "2026-11-14",
+      "tasksDone": 1,
+      "focusMinutes": 30,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": null,
+      "gameMinutes": 45
+    },
+    {
+      "date": "2026-11-15",
+      "tasksDone": 5,
+      "focusMinutes": 170,
+      "setsDone": null,
+      "mealsTaken": 1,
+      "waterML": 2000,
+      "gameMinutes": 38
+    },
+    {
+      "date": "2026-11-16",
+      "tasksDone": 4,
+      "focusMinutes": 145,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-17",
+      "tasksDone": 3,
+      "focusMinutes": 105,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1500,
+      "gameMinutes": 24
+    },
+    {
+      "date": "2026-11-18",
+      "tasksDone": 2,
+      "focusMinutes": 55,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": 17
+    },
+    {
+      "date": "2026-11-19",
+      "tasksDone": 1,
+      "focusMinutes": 30,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1000,
+      "gameMinutes": 55
+    },
+    {
+      "date": "2026-11-20",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-21",
+      "tasksDone": 4,
+      "focusMinutes": 145,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": 41
+    },
+    {
+      "date": "2026-11-22",
+      "tasksDone": 3,
+      "focusMinutes": 105,
+      "setsDone": 9,
+      "mealsTaken": 2,
+      "waterML": 1500,
+      "gameMinutes": 34
+    },
+    {
+      "date": "2026-11-23",
+      "tasksDone": 2,
+      "focusMinutes": 55,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": 27
+    },
+    {
+      "date": "2026-11-24",
+      "tasksDone": 1,
+      "focusMinutes": 30,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1000,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-25",
+      "tasksDone": 5,
+      "focusMinutes": 170,
+      "setsDone": 9,
+      "mealsTaken": 1,
+      "waterML": 2000,
+      "gameMinutes": 58
+    },
+    {
+      "date": "2026-11-26",
+      "tasksDone": 4,
+      "focusMinutes": 145,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": null,
+      "gameMinutes": 51
+    },
+    {
+      "date": "2026-11-27",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-28",
+      "tasksDone": 2,
+      "focusMinutes": null,
+      "setsDone": 9,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-11-29",
+      "tasksDone": 1,
+      "focusMinutes": 30,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1000,
+      "gameMinutes": 30
+    },
+    {
+      "date": "2026-11-30",
+      "tasksDone": 5,
+      "focusMinutes": 170,
+      "setsDone": null,
+      "mealsTaken": 1,
+      "waterML": 2000,
+      "gameMinutes": 23
+    },
+    {
+      "date": "2026-12-01",
+      "tasksDone": 3,
+      "focusMinutes": 75,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": 40
+    },
+    {
+      "date": "2026-12-02",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1000,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-12-03",
+      "tasksDone": 3,
+      "focusMinutes": 100,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1500,
+      "gameMinutes": 25
+    },
+    {
+      "date": "2026-12-04",
+      "tasksDone": 4,
+      "focusMinutes": 105,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-12-05",
+      "tasksDone": 2,
+      "focusMinutes": 25,
+      "setsDone": 6,
+      "mealsTaken": 1,
+      "waterML": null,
+      "gameMinutes": 45
+    },
+    {
+      "date": "2026-12-06",
+      "tasksDone": 2,
+      "focusMinutes": 65,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1000,
+      "gameMinutes": 60
+    },
+    {
+      "date": "2026-12-07",
+      "tasksDone": 4,
+      "focusMinutes": 120,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1500,
+      "gameMinutes": 20
+    },
+    {
+      "date": "2026-12-08",
+      "tasksDone": 3,
+      "focusMinutes": 90,
+      "setsDone": null,
+      "mealsTaken": 3,
+      "waterML": 1250,
+      "gameMinutes": 35
+    },
+    {
+      "date": "2026-12-09",
+      "tasksDone": 5,
+      "focusMinutes": 150,
+      "setsDone": 12,
+      "mealsTaken": 3,
+      "waterML": 1750,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-12-10",
+      "tasksDone": 3,
+      "focusMinutes": 70,
+      "setsDone": null,
+      "mealsTaken": 2,
+      "waterML": 1250,
+      "gameMinutes": 30
+    },
+    {
+      "date": "2026-12-11",
+      "tasksDone": 4,
+      "focusMinutes": 115,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1500,
+      "gameMinutes": 40
+    },
+    {
+      "date": "2026-12-12",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-12-13",
+      "tasksDone": 1,
+      "focusMinutes": 25,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": 500,
+      "gameMinutes": null
+    },
+    {
+      "date": "2026-12-14",
+      "tasksDone": 4,
+      "focusMinutes": 135,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1500,
+      "gameMinutes": 24
+    }
+  ],
+  "periods": [
+    {
+      "from": "2026-12-07",
+      "to": "2026-12-13",
+      "tasksDone": 20,
+      "focusMinutes": 570,
+      "setsDone": 30,
+      "mealsTaken": 14,
+      "waterML": 7750,
+      "gameMinutes": 125
+    },
+    {
+      "from": "2026-12-14",
+      "to": "2026-12-20",
+      "tasksDone": 4,
+      "focusMinutes": 135,
+      "setsDone": 9,
+      "mealsTaken": 3,
+      "waterML": 1500,
+      "gameMinutes": 24
+    },
+    {
+      "from": "2026-12-01",
+      "to": "2026-12-31",
+      "tasksDone": 38,
+      "focusMinutes": 1075,
+      "setsDone": 54,
+      "mealsTaken": 31,
+      "waterML": 16250,
+      "gameMinutes": 319
+    },
+    {
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "tasksDone": 75,
+      "focusMinutes": 2315,
+      "setsDone": 90,
+      "mealsTaken": 58,
+      "waterML": 34250,
+      "gameMinutes": 759
+    },
+    {
+      "from": "2026-11-30",
+      "to": "2026-12-06",
+      "tasksDone": 19,
+      "focusMinutes": 540,
+      "setsDone": 15,
+      "mealsTaken": 15,
+      "waterML": 9000,
+      "gameMinutes": 193
+    },
+    {
+      "from": "2026-12-12",
+      "to": "2026-12-12",
+      "tasksDone": null,
+      "focusMinutes": null,
+      "setsDone": null,
+      "mealsTaken": null,
+      "waterML": null,
+      "gameMinutes": null
+    }
+  ]
+}

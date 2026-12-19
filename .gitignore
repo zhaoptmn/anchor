@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# SwiftPM / Xcode build output
+.build/
+.swiftpm/
+DerivedData/
+build/
+dist/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+
+# Compile/package artifacts
+*.app
+*.dmg
+*.zip
+*.dSYM/
+*.log
+*.tmp
+
+# Local data and credentials
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+*.pem
+*.key
+tokens.json
